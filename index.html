@@ -39,23 +39,8 @@
         nav a:hover { color: var(--primary); border-bottom: 2px solid var(--accent); }
         .section { margin-bottom: 40px; }
         h2 { border-left: 5px solid var(--accent); padding-left: 10px; color: var(--primary); }
-        .experience-item { margin-bottom: 15px; }
+        .experience-item, .edu-item { margin-bottom: 15px; }
         .date { color: #666; font-style: italic; font-size: 0.9em; }
-        .video-container {
-            position: relative;
-            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
-            height: 0;
-            overflow: hidden;
-            background: #000;
-            margin-top: 20px;
-        }
-        .video-container iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-        }
         footer { font-size: 0.8em; color: #888; text-align: center; margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px; }
     </style>
 </head>
@@ -75,6 +60,7 @@
 <nav>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
     <a href="https://scholar.google.com/citations?user=f62Z-JwAAAAJ" target="_blank">Publications</a>
     <a href="https://youtube.com/@luisyoichimorales?si=HKmh8AGWQJF-C5bb" target="_blank">Videos (YouTube)</a>
 </nav>
@@ -83,7 +69,7 @@
     <h2>Research Interest</h2>
     <p>
         I am a Research Scientist specialist in <strong>Human-Robot Interaction</strong> and <strong>Autonomous Navigation</strong>. 
-        I build Human-Centered Systems utilizing traditional A.I. with modern Machine Learning methods in real-world environments.
+        I build Human-Centered Systems where I utilize traditional A.I. with modern Machine Learning methods in real-world environments.
     </p>
 </section>
 
@@ -91,6 +77,7 @@
     <h2>Professional Experience</h2>
     <div class="experience-item">
         <strong>Staff Researcher</strong> | Standard AI <span class="date">(2019 – Present)</span>
+        <br>Technical research advisor at Araya.
     </div>
     <div class="experience-item">
         <strong>Designated Associate Professor</strong> | Nagoya University <span class="date">(2016 – 2019)</span>
@@ -100,12 +87,13 @@
     </div>
 </section>
 
-<section id="videos" class="section">
-    <h2>Research Videos</h2>
-    <p>You can find my research demonstrations on my <a href="https://youtube.com/@luisyoichimorales?si=HKmh8AGWQJF-C5bb">YouTube Channel</a>.</p>
-    
-    <div class="video-container">
-        <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=luisyoichimorales" frameborder="0" allowfullscreen></iframe>
+<section id="education" class="section">
+    <h2>Education</h2>
+    <div class="edu-item">
+        <strong>Ph.D. in Robotics</strong> | University of Tsukuba <span class="date">(2006 – 2009)</span>
+    </div>
+    <div class="edu-item">
+        <strong>B.S. Communications and Electronics</strong> | IPN Mexico <span class="date">(1997 – 2002)</span>
     </div>
 </section>
 
